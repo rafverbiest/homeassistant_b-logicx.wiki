@@ -1,0 +1,37 @@
+# Welcome to the homeassistant_b-logicx wiki!
+
+B-Logicx is a small Belgian producer of home automation equipment, based in Heist-op-den-berg.
+
+https://b-logicx.be/
+
+This author is not affiliated with the B-Logicx company in any way.
+
+Their products use EIB/KNX cabling and a standard DC 24V power supply. 3 wires are used: black for 0, red for +24V and yellow as the pull-up bus wire. The white wire is unused.
+
+Although the B-logicx website mentions Home Assistant and provides an example for a limited connection though their own "Home Server", it is my opinion that their Home Server hardware is not required, as Home Assistant is a much more powerful and versatile "server".
+
+It is the aim of this project to lift B-Logicx up and ready it for new possibilities.
+
+This integration connects directly to their NWM/NWM-2/MWX module and keeps the connection open to monitor and control as many bus addresses as needed.
+
+## Features currently working:
+* Normal bus member (RLM or Software Member).
+Displayed as a switch that's either On (Set) or Off (Reset). You can select how to toggle the switch in config flow (i.e. using B-Logicx Toggle or Timer command or Set/Reset)
+* Normal switch EXU mode (listen-only).
+Displayed as binary sensor.
+* Roller shutter (double RLM).
+Displayed as a cover.
+* Sfeer triggering.
+Displayed as a list to select from.
+* LDM (light sensor)
+* TSM (Temperature sensor).
+Two types exist but I only have the heating type to test at the moment.
+* YAML import to facilitate keeping a list of bus addresses and quickly importing them into the integration. Perhaps one day the official B-Logicx software can be made to export selected addresses into this format.
+
+## Installation
+* Just drop the b_logicx folder into /custom_compontents/b_logicx/ and reload HA!
+* Then click "add integration" in settings and the config-flow should ask for the NWM/NWX IP address.
+* **Note: be aware: NWM/NWX hardware is limited to a single connection. When the integration is operational, you will not be able to connect using the B-Logicx Windows based configuration software!**
+
+
+
