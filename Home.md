@@ -6,13 +6,13 @@ https://b-logicx.be/
 
 This author is not affiliated with the B-Logicx company in any way.
 
-Their products use EIB/KNX cabling and a standard DC 24V power supply. 3 wires are used: black for 0, red for +24V and yellow as the pull-up bus wire. The white wire is unused.
+Their products use EIB/KNX cabling and a standard DC 24V power supply. 3 wires are used: black for 0, red for +24V and yellow is the actual bus signal, pulled up to 24V using a resistor. The white wire is not used.
 
-Although the B-logicx website mentions Home Assistant and provides an example for a limited connection though their own "Home Server", it is my opinion that their Home Server hardware is not required, as Home Assistant is a much more powerful and versatile "server".
+Although the B-Logicx website mentions Home Assistant and provides an example for a limited connection though their own "Home Server" BHS, it is my opinion that their Home Server hardware is not required, as Home Assistant is a much more capable and versatile "server".
 
 It is the aim of this project to lift B-Logicx up and ready it for new possibilities.
 
-This integration connects directly to their NWM/NWM-2/MWX module and keeps the connection open to monitor and control as many bus addresses as needed.
+This integration connects directly to B-Logicx' NWM/NWM-2/MWX module and keeps the connection open to monitor and control as many bus addresses as needed.
 
 ## Features currently working:
 * Normal bus member (RLM or Software Member).
@@ -25,6 +25,7 @@ Displayed as a cover.
 Displayed as a list to select from.
 * LDM (light sensor)
 * TSM (Temperature sensor).
+* RTC sync (Real-Time-Clock). The BL-RTC module drifts away quite badly and is not DST-aware. By adding the RTC's bus address, the integration will sync the time at a given interval is capable of doing supplemental syncs twice a year when the clock changes for DST!
 Two types exist but I only have the heating type to test at the moment.
 * YAML import to facilitate keeping a list of bus addresses and quickly importing them into the integration. Perhaps one day the official B-Logicx software can be made to export selected addresses into this format.
 
