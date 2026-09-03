@@ -14,6 +14,8 @@ It is the aim of this project to lift B-Logicx up and ready it for new possibili
 
 This integration connects directly to B-Logicx' NWM/NWM-2/MWX module and keeps the connection open to monitor and control as many bus addresses as needed.
 
+It is *not* the goal of this project to replace the official BLConfig software. That remains needed to program and configure all building blocks. This integration just aims to communicate with the bus and read/write the "members" to enable collaboration between B-Logicx and other integrations like Zigbee/Shelly/Modbus (or anything else HA integrates with!)
+
 ## Features currently working:
 * Normal bus member (RLM or Software Member).
 Displayed as a switch that's either On (Set) or Off (Reset). You can select how to toggle the switch in config flow (i.e. using B-Logicx Toggle or Timer command or Set/Reset)
