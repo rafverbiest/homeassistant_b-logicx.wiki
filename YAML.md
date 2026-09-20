@@ -14,11 +14,11 @@ Er is ook `examples/demo_site.yaml` in de repository.
 
 ## Import
 
-In de integratie-opties: YAML importeren (bestand uploaden). Ongeldige combinaties (bijv. SoftM + `check_status`, SoftM zonder Set/Reset) worden geweigerd met een duidelijke fout.
+In de integratie-opties: YAML importeren (bestand uploaden). Ongeldige combinaties (bijv. SoftM + `check_status`, SoftM zonder Set/Reset) worden geweigerd.
 
 ## Export
 
-Via de opties kun je de huidige configuratie exporteren en downloaden (ondertekende download-URL in HA). Geëxporteerde types gebruiken o.a. `readonly` (niet meer `exu`).
+Via de opties kun je de huidige configuratie exporteren en downloaden.
 
 ## Tips
 

@@ -1,0 +1,32 @@
+# B-Logicx upgrades
+
+**Nederlands** · [English](Alternatives) · [← Home](Home)
+
+## Sommige modules zijn niet meer nodig
+
+Met een **BL-NWM / BL-NWX** en deze Home Assistant-integratie zit HA al op de B-Logicx-bus. Daardoor is een apart B-Logicx-WiFi-traject voor schakelaars niet meer nodig.
+
+**BL-ST2**, **BL-ST4** en **BL-WRL** bieden een manier om B-Logicx te koppelen aan een (dedicated) WiFi-netwerk en zo schakelaars of acties op afstand te bedienen.
+
+Omdat deze integratie de bus rechtstreeks monitort en bestuurt, kun je voor *nieuwe* draadloze schakelaars en actuatoren vaak kiezen voor wat Home Assistant al goed ondersteunt — bijvoorbeeld **Shelly**, **Zigbee**, **Matter**, of een andere HA-integratie — en die in HA laten samenwerken met je bestaande B-Logicx-leden (RLM’s, SoftM’s, sfeer, RTC, …).
+
+Je bouwt dan geen tweede, parallel bedieningsnetwerk naast de bus; HA is de gemeenschappelijke laag.
+
+- **Voorbeeld:** gebruik een Niko-schakelaar met een INM om een Shelly-stopcontact te schakelen.
+
+## Automatisaties
+
+### RLM
+
+B-Logicx voorziet in één AND- en één OR-poort per RLM, alsook een stappenautomaat.
+
+### INM
+
+In elke INM zit een ‘Virtuele sturing’ en een ‘Software Member Timer’.
+
+### Deze integratie
+
+Door gebruik te maken van Home Assistant zijn allerlei complexere automatisaties mogelijk, zonder limieten, over de grenzen van de verschillende technologieën heen. Bijvoorbeeld:
+
+- Met Zigbee-raam/deursensoren: sluit het rolgordijn niet als het raam nog open staat.
+- Zet je boiler aan of uit gebaseerd op de opbrengst van je zonnepanelen.

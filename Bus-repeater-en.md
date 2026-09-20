@@ -16,8 +16,6 @@ BL-NWM / BL-NWX accept **one** TCP client. With the repeater enabled, Home Assis
 - **Localhost** (loopback): always allowed.  
 - Other subnets: rejected.
 
-Raw RX (including Program traffic) is teed to clients; client TX is forwarded under the hub request lock.
-
 ## Without the repeater
 
 Without this feature you need a second NWM/NWX or a **BL-NWM2** to run HA and BLConfig at the same time.

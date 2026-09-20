@@ -16,7 +16,6 @@ BL-NWM / BL-NWX aanvaarden **één** TCP-client. Met de repeater houdt Home Assi
 - **Localhost** (loopback): altijd toegelaten.  
 - Andere subnetten: geweigerd.
 
-Ruwe RX (inclusief Program-verkeer) gaat mee naar clients; client-TX wordt doorgestuurd onder de hub-request-lock.
 
 ## Zonder repeater
 

@@ -14,11 +14,11 @@ The repository also has `examples/demo_site.yaml`.
 
 ## Import
 
-In the integration options: import YAML (upload a file). Invalid combinations (e.g. SoftM + `check_status`, SoftM without Set/Reset) are rejected with a clear error.
+In the integration options: import YAML (upload a file). Invalid combinations (e.g. SoftM + `check_status`, SoftM without Set/Reset) are rejected.
 
 ## Export
 
-From options you can export the current configuration and download it (signed download URL in HA). Exported types use e.g. `readonly` (not legacy `exu`).
+From options you can export the current configuration and download it.
 
 ## Tips
 

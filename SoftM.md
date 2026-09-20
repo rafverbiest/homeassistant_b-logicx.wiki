@@ -10,8 +10,7 @@ Home Assistant kan als **virtuele statusmodule (VSM)** optreden voor Software Me
 |-------------|--------|
 | **Toggle** | Geheugen omklappen, **Set** of **Reset** uitzenden (annuleert SoftM-timer) |
 | **Status** | Antwoorden met **Set** / **Reset** uit geheugen (**annuleert de SoftM-timer niet**) |
-| **Timer** (optioneel) | **Set**, wacht `softm_timer` seconden, daarna **Reset** (`softm_timer` is géén HA auto-off) |
-| Externe / HA **Set** / **Reset** | Geheugen bijwerken en SoftM-timer annuleren (eigen antwoord-echo’s van SoftM doen dat niet) |
+| **Timer** (optioneel) | **Set**, wacht `softm_timer` seconden, daarna **Reset**. Vergelijkbaar met de BL-INM *software member timer*, maar beter: deze timer gehoorzaamt wél een **Reset**-commando — een vervelende tekortkoming van echte SoftM-timers. |
 
 ## Inschakelen
 
@@ -22,6 +21,6 @@ Beide nodig:
 
 ## Belangrijke regels
 
-- SoftM-tracking **niet** combineren met `check_status` op hetzelfde adres (YAML/UI weigeren dat).
+- SoftM-tracking **niet** combineren met `check_status` op hetzelfde adres (YAML/UI weigeren dat). Je kan onmogelijk tegelijk de statusmodule zijn voor een adres én de status opvragen aan de bus: dat Status-commando zou dan door jezelf moeten worden beantwoord, wat geen steek houdt.
 - SoftM-tracking **niet** inschakelen als een hardware **BL-STA** dat SoftM-adres al volgt.
-- SoftM-adressen **moeten** `on_command: Set` en `off_command: Reset` gebruiken. Toggle (of een ander commando) wordt geweigerd: de VSM beantwoordt bus-Toggle al; een HA-Toggle zou dubbel omschakelen.
+- SoftM-adressen **moeten** `on_command: Set` en `off_command: Reset` gebruiken. Toggle (of een ander commando) wordt geweigerd: de virtuele statusmodule beantwoordt bus-Toggle (en Timer) al; een HA-Toggle zou dubbel omschakelen.

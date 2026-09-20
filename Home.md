@@ -24,6 +24,7 @@ Deze auteur is **niet** gelieerd aan B-Logicx. De officiële site vermeldt Home 
 | Meerdere TCP-clients | [Bus-repeater](Bus-repeater) |
 | blxmonitor, logging | [Diagnostiek](Diagnostiek) |
 | Import/export | [YAML](YAML) |
+| B-Logicx upgrades (ST2/ST4/WRL, …) | [Alternatieven](Alternatieven) |
 
 ## Functies (kort)
 
