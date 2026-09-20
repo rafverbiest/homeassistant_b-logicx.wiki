@@ -1,0 +1,27 @@
+# TCP bus repeater
+
+[Nederlands](Bus-repeater) · **English** · [← Home](Home-en)
+
+BL-NWM / BL-NWX accept **one** TCP client. With the repeater enabled, Home Assistant keeps that single link and listens on HA (default port `10001`) so **BLConfig** / **blxmonitor** on the same LAN subnet as the NWM can share the bus.
+
+## Enabling
+
+1. **Integration settings** → *Enable TCP bus repeater* (port default `10001`).
+2. Point BLConfig / blxmonitor at the **Home Assistant IP**, not the gateway IP.  
+   On the HA host itself you may use `127.0.0.1` (localhost is always allowed).
+
+## Access
+
+- Clients on the NWM’s **`/24`**: allowed.  
+- **Localhost** (loopback): always allowed.  
+- Other subnets: rejected.
+
+Raw RX (including Program traffic) is teed to clients; client TX is forwarded under the hub request lock.
+
+## Without the repeater
+
+Without this feature you need a second NWM/NWX or a **BL-NWM2** to run HA and BLConfig at the same time.
+
+## Warning
+
+The repeater is still lightly tested. Do **not** rely on it yet as the only path for critical **Program** actions in BLConfig.
