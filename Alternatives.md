@@ -28,5 +28,6 @@ Each INM includes a ‘Virtual control’ and a ‘Software Member Timer’.
 
 With Home Assistant, much more complex automations become possible — without the same limits, and across technology boundaries. For example:
 
-- With Zigbee window/door sensors: do not close the roller blind while the window is still open.
-- Turn your boiler on or off based on solar-panel yield.
+- With Zigbee window/door sensors: do not allow the roller blind to close while the window is still open, to avoid damage.
+- Read the tariff from your digital meter (or online if pricing is set per quarter-hour) and switch non-priority loads via RLMs on and off against threshold values.
+- Turn your boiler on or off based on solar-panel yield. Read that directly from the inverter, and even take the weather forecast into account.
