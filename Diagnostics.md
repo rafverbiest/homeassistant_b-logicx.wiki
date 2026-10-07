@@ -8,8 +8,6 @@
 python3 /config/custom_components/b_logicx/b_logicx/blxmonitor.py -i <ha-or-gateway-ip> -p 10001
 ```
 
-A thin wrapper at `.../b_logicx/blxmonitor.py` still re-execs that path for older commands.
-
 ## Options
 
 | Option | Meaning |

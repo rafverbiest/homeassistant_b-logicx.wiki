@@ -8,8 +8,6 @@
 python3 /config/custom_components/b_logicx/b_logicx/blxmonitor.py -i <ha-of-gateway-ip> -p 10001
 ```
 
-Een dunne wrapper op `.../b_logicx/blxmonitor.py` start die path nog steeds opnieuw voor oudere commando’s.
-
 ## Opties
 
 | Optie | Betekenis |

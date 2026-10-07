@@ -12,9 +12,10 @@ BL-NWM / BL-NWX accept **one** TCP client. With the repeater enabled, Home Assis
 
 ## Access
 
-- Clients on the NWM’s **`/24`**: allowed.  
+In integration settings you enter a **CIDR** (for example `192.168.50.0/24`). Only clients in that subnet are allowed.
+
 - **Localhost** (loopback): always allowed.  
-- Other subnets: rejected.
+- Empty subnet: previous behaviour (the gateway address’s `/24`).
 
 ## Without the repeater
 

@@ -8,7 +8,7 @@ Adressen kun je beheren in de UI of als YAML.
 
 In de integratie zit een voorbeeld:
 
-`custom_components/b_logicx/template.yaml`
+`custom_components/b_logicx/flow/template.yaml`
 
 Er is ook `examples/demo_site.yaml` in de repository.
 

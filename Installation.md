@@ -31,6 +31,6 @@ Also see the [README](https://github.com/rafverbiest/homeassistant_b-logicx/blob
 After adding the integration:
 
 - Configure **addresses** in the options UI (add / edit / remove), or  
-- Import a YAML file ([YAML](YAML-en), template: `custom_components/b_logicx/template.yaml`).
+- Import a YAML file ([YAML](YAML-en), template: `custom_components/b_logicx/flow/template.yaml`).
 
 Optional later: SoftM status tracking and the TCP bus repeater under **integration settings** — see [SoftM](SoftM-en) and [Bus repeater](Bus-repeater-en).

@@ -31,6 +31,6 @@ Zie ook de [README](https://github.com/rafverbiest/homeassistant_b-logicx#instal
 Na toevoegen van de integratie:
 
 - Stel **adressen** in via de opties-UI (toevoegen / bewerken / verwijderen), of  
-- Importeer een YAML-bestand ([YAML](YAML), sjabloon: `custom_components/b_logicx/template.yaml`).
+- Importeer een YAML-bestand ([YAML](YAML), sjabloon: `custom_components/b_logicx/flow/template.yaml`).
 
 Optioneel later: SoftM status-tracking en TCP bus repeater in de **integratie-instellingen** — zie [SoftM](SoftM) en [Bus-repeater](Bus-repeater).

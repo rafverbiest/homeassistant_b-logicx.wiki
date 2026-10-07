@@ -28,9 +28,10 @@ Deze auteur is **niet** gelieerd aan B-Logicx. De officiële site vermeldt Home 
 
 ## Functies (kort)
 
-- Normale busleden (RLM / SoftM) als schakelaar  
+- RLM- en SoftM-schakelaars  
 - Alleen-lezen adressen als binary sensor  
 - Rolluik (dubbele RLM) als cover  
+- BL-AUD als mediaspeler (bronnen, volume omhoog/omlaag, dempen)  
 - Sfeer als keuzelijst  
 - LDM (licht), TSM (temperatuur), RTC-sync (incl. DST)  
 - SoftM VSM in HA, TCP bus repeater, YAML import/export  

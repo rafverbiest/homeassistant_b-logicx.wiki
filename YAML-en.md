@@ -8,7 +8,7 @@ Addresses can be managed in the UI or as YAML.
 
 The integration ships with a sample:
 
-`custom_components/b_logicx/template.yaml`
+`custom_components/b_logicx/flow/template.yaml`
 
 The repository also has `examples/demo_site.yaml`.
 

@@ -12,9 +12,10 @@ BL-NWM / BL-NWX aanvaarden **één** TCP-client. Met de repeater houdt Home Assi
 
 ## Toegang
 
-- Clients op de **`/24`** van de NWM: toegelaten.  
+In de integratie-instellingen vul je een **CIDR** in (bijvoorbeeld `192.168.50.0/24`). Alleen clients in dat subnet worden toegelaten.
+
 - **Localhost** (loopback): altijd toegelaten.  
-- Andere subnetten: geweigerd.
+- Leeg subnet: oud gedrag (de `/24` van het gateway-adres).
 
 
 ## Zonder repeater

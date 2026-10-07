@@ -28,9 +28,10 @@ This author is **not** affiliated with B-Logicx. The official site mentions Home
 
 ## Features (short)
 
-- Normal bus members (RLM / SoftM) as switches  
+- RLM and SoftM switches  
 - Read-only addresses as binary sensors  
 - Roller shutter (dual RLM) as cover  
+- BL-AUD as a media player (sources, volume up/down, mute)  
 - Sfeer as a select list  
 - LDM (light), TSM (temperature), RTC sync (incl. DST)  
 - SoftM VSM in HA, TCP bus repeater, YAML import/export  
