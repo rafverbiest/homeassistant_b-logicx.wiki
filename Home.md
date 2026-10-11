@@ -20,6 +20,7 @@ Deze auteur is **niet** gelieerd aan B-Logicx. De officiële site vermeldt Home 
 |-----------|--------|
 | Installeren (HACS / handmatig) | [Installatie](Installatie) |
 | Adrestypes, UI, YAML | [Configuratie](Configuratie) |
+| Dimmer (percentage, Set/Reset) | [Dimmer](Dimmer) |
 | Virtuele statusmodule | [SoftM](SoftM) |
 | Meerdere TCP-clients | [Bus-repeater](Bus-repeater) |
 | blxmonitor, logging | [Diagnostiek](Diagnostiek) |
@@ -33,5 +34,6 @@ Deze auteur is **niet** gelieerd aan B-Logicx. De officiële site vermeldt Home 
 - Rolluik (dubbele RLM) als cover  
 - BL-AUD als mediaspeler (bronnen, volume omhoog/omlaag, dempen)  
 - Sfeer als keuzelijst  
-- LDM (licht), TSM (temperatuur), RTC-sync (incl. DST)  
+- Dimmer als lamp (percentage, Set/Reset)  
+- LDM (licht), TSM (temperatuur), WSM (windsnelheid), BL-BM8 (deurbel), RTC-sync (incl. DST)  
 - SoftM VSM in HA, TCP bus repeater, YAML import/export  

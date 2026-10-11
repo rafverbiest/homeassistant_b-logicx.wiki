@@ -20,6 +20,7 @@ This author is **not** affiliated with B-Logicx. The official site mentions Home
 |-------|------|
 | Install (HACS / manual) | [Installation](Installation) |
 | Address types, UI, YAML | [Configuration](Configuration) |
+| Dimmer (percent, Set/Reset) | [Dimmer](Dimmer-en) |
 | Virtual status module | [SoftM](SoftM-en) |
 | Multiple TCP clients | [Bus repeater](Bus-repeater-en) |
 | blxmonitor, logging | [Diagnostics](Diagnostics) |
@@ -33,5 +34,6 @@ This author is **not** affiliated with B-Logicx. The official site mentions Home
 - Roller shutter (dual RLM) as cover  
 - BL-AUD as a media player (sources, volume up/down, mute)  
 - Sfeer as a select list  
-- LDM (light), TSM (temperature), RTC sync (incl. DST)  
+- Dimmer as a light (percent, Set/Reset)  
+- LDM (light), TSM (temperature), WSM (wind speed), BL-BM8 (doorbell), RTC sync (incl. DST)  
 - SoftM VSM in HA, TCP bus repeater, YAML import/export  

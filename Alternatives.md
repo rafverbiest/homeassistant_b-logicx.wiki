@@ -12,7 +12,7 @@ Because this integration monitors and controls the bus directly, for *new* wirel
 
 You then avoid building a second, parallel control network beside the bus; HA is the shared layer.
 
-- **Example:** use a Niko switch with an INM to control a Shelly socket.
+- **Example:** use a Niko switch with an INM to switch a Shelly or Zigbee socket (very cheap to get on Amazon or at IKEA).
 
 ## Automations
 

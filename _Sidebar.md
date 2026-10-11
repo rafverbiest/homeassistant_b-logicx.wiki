@@ -3,6 +3,7 @@
 **Nederlands**
 * [Installatie](Installatie)
 * [Configuratie](Configuratie)
+* [Dimmer](Dimmer)
 * [SoftM](SoftM)
 * [Bus-repeater](Bus-repeater)
 * [Diagnostiek](Diagnostiek)
@@ -12,6 +13,7 @@
 **English**
 * [Installation](Installation)
 * [Configuration](Configuration)
+* [Dimmer](Dimmer-en)
 * [SoftM](SoftM-en)
 * [Bus repeater](Bus-repeater-en)
 * [Diagnostics](Diagnostics)

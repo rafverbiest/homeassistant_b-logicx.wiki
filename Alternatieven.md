@@ -12,7 +12,7 @@ Omdat deze integratie de bus rechtstreeks monitort en bestuurt, kun je voor *nie
 
 Je bouwt dan geen tweede, parallel bedieningsnetwerk naast de bus; HA is de gemeenschappelijke laag.
 
-- **Voorbeeld:** gebruik een Niko-schakelaar met een INM om een Shelly-stopcontact te schakelen.
+- **Voorbeeld:** gebruik een Niko-schakelaar met een INM om een Shelly of Zigbee-stopcontact te schakelen (spotgoedkoop op Amazon of bij IKEA te verkrijgen)
 
 ## Automatisaties
 

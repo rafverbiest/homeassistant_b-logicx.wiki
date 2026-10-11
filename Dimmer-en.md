@@ -1,0 +1,41 @@
+# Dimmer
+
+[Nederlands](Dimmer) · **English** · [← Home](Home-en)
+
+A dimmer is a bus member on a physical group and a physical address. That group is the room, the same group as that room's Sfeer entries. Home Assistant shows one light: a master switch and a slider from 0 to 100.
+
+There are 3 ways to control dimmers:
+
+1. With Sfeer
+2. Individually
+3. With scenes via HA (this is the same as 1, except that HA takes over and controls the dimmers individually)
+
+All of these can be used together, but I would choose to do it only through Sfeer or scenes where possible. Because of the technical limits of the B-Logicx protocol, it is hard for Home Assistant to know the dimmer's set light level in percent. Home Assistant can set the dimmer to a requested percentage, but once the level is changed with an INM (for example by holding the button and releasing at the right moment) the percentage shown in HA is unknown afterwards, because it cannot be read back from the bus.
+
+## What a Sfeer is (set up via BLConfig)
+
+A Sfeer is a recorded setting for the dimmers that share a group. You set the dimmers to a good level by hand and then record the Sfeer. It then sits at address 221 through 228. At most eight per room.
+
+This integration calls a Sfeer by sending `Dimmer` to `<group> 221`–`228`. The dimmers that take part answer themselves with `Set` or `Reset` on their own address. That answer shows which lamp is on. We do not know the recorded percentage, but we do know which of the at most eight Sfeer entries is active.
+
+Some dimmers also send `Set` or `Reset` to particular RLMs or SoftMs when a Sfeer runs, from a condition saved with that Sfeer. That normally goes through BLConfig, but automations can do it through HA as well.
+
+## Why a slider
+
+Finding a good level by holding the button is not a pleasant daily control. With many LED lamps the useful range sits in a small slice of the actual operating range, and because of the delay on the bus you release the button too late. With the slider you can send a value in percent, either by hand or through automations.
+
+## Options configured in BLConfig that HA should know too
+
+| Option | YAML | Default |
+|--------|------|---------|
+| Remembers dim level when off | `remembers_level` | off |
+| Participates in Sfeer | `participates_in_moods` | on |
+
+```yaml
+- type: dimmer
+  name: Table lamp
+  group: 5
+  address: 40
+  remembers_level: false
+  participates_in_moods: true
+```
