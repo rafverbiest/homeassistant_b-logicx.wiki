@@ -2,7 +2,7 @@
 
 [Nederlands](Dimmer) · **English** · [← Home](Home-en)
 
-A dimmer is a bus member on a physical group and a physical address. That group is the room, the same group as that room's Sfeer entries. Home Assistant shows one light: a master switch and a slider from 0 to 100.
+A dimmer is a bus member on a physical group and a physical address. That group is the room, the same group as that room's Sfeer entries. Home Assistant shows one light: a master switch and a slider from 0 to 100. On and off send a short `Dimmer` tap to that address, followed by `Dimmer` to 220. The dimmer answers with `Set` or `Reset`.
 
 There are 3 ways to control dimmers:
 
@@ -10,7 +10,7 @@ There are 3 ways to control dimmers:
 2. Individually
 3. With scenes via HA (this is the same as 1, except that HA takes over and controls the dimmers individually)
 
-All of these can be used together, but I would choose to do it only through Sfeer or scenes where possible. Because of the technical limits of the B-Logicx protocol, it is hard for Home Assistant to know the dimmer's set light level in percent. Home Assistant can set the dimmer to a requested percentage, but once the level is changed with an INM (for example by holding the button and releasing at the right moment) the percentage shown in HA is unknown afterwards, because it cannot be read back from the bus.
+All of these can be used together, but I would choose to do it only through Sfeer or scenes where possible. Because of the technical limits of the B-Logicx protocol, it is hard for Home Assistant to know the dimmer's set light level in percent. Home Assistant can set the dimmer to a requested percentage. A short tap leaves that percentage in place, but once the level is changed with an INM (for example by holding the button and releasing at the right moment) the percentage shown in HA is unknown afterwards, because it cannot be read back from the bus.
 
 ## What a Sfeer is (set up via BLConfig)
 

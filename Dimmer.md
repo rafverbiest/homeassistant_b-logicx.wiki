@@ -2,14 +2,14 @@
 
 **Nederlands** · [English](Dimmer-en) · [← Home](Home)
 
-Een dimmer is een busmember op een fysieke groep en een fysiek adres. Die groep is de kamer, dezelfde groep als de sferen van die kamer. Home Assistant toont één lamp: een hoofdschakelaar en een schuifregelaar van 0 tot 100.
+Een dimmer is een busmember op een fysieke groep en een fysiek adres. Die groep is de kamer, dezelfde groep als de sferen van die kamer. Home Assistant toont één lamp: een hoofdschakelaar en een schuifregelaar van 0 tot 100. Aan en uit gaat met een korte `Dimmer`-puls naar dat adres, gevolgd door `Dimmer` naar 220. De dimmer antwoordt zelf met `Set` of `Reset`.
 
 Er zijn 3 manieren om dimmers te besturen:
 1. Met Sferen
 2. Individueel
 3. Met Scenes via HA (dit is hetzelfde als nr.1 behalve dat HA de controle overneemt en de dimmers individueel bedient)
 
-Alle manieren kunnen door elkaar gebruikt worden, maar zelf zou ik kiezen om het alleen via Sferen of Scenes te doen waar mogelijk. Door de technische limitaties van het B-Logicx protocol is het moeilijk voor Home Assistant om de ingestelde lichtwaarde in procent van de dimmer te weten te komen. Home Assistant kan wel de dimmer op een gevraagd percentage zetten, maar zodra het lichtniveau met een INM wordt aangepast (door bijvoorbeeld lang te drukken en op het goede moment los te laten) dan zal het getoonde percentage in HA daarna onbekend zijn omdat het niet over de bus kan worden ingelezen.
+Alle manieren kunnen door elkaar gebruikt worden, maar zelf zou ik kiezen om het alleen via Sferen of Scenes te doen waar mogelijk. Door de technische limitaties van het B-Logicx protocol is het moeilijk voor Home Assistant om de ingestelde lichtwaarde in procent van de dimmer te weten te komen. Home Assistant kan wel de dimmer op een gevraagd percentage zetten. Een korte puls laat dat percentage staan, maar zodra het lichtniveau met een INM wordt aangepast (door bijvoorbeeld lang te drukken en op het goede moment los te laten) dan zal het getoonde percentage in HA daarna onbekend zijn omdat het niet over de bus kan worden ingelezen.
 
 ## Wat een sfeer is (instellen via BLConfig)
 

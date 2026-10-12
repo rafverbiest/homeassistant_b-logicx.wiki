@@ -9,7 +9,7 @@ Adressen beheer je in de **integratie-opties** (UI) of via [YAML](YAML)-import/e
 | YAML | HA-entity | Opmerking |
 |------|-----------|-----------|
 | `rlm` | `switch` | `on_command` / `off_command` (Set, Reset, Toggle, …) |
-| `dimmer` | `light` | Fysiek adres. Schuifregelaar 0–100, aan/uit via Set/Reset. Zie [Dimmer](Dimmer) |
+| `dimmer` | `light` | Fysiek adres. Schuifregelaar 0–100. Aan/uit is een korte Dimmer-puls; Set/Reset is het antwoord. Zie [Dimmer](Dimmer) |
 | `softm` | `switch` | Zelfde commando's. Tracking en timer: [SoftM](SoftM) |
 | `readonly` | `binary_sensor` | Alleen Set/Reset observeren; geen sturing |
 | `shutter` | `cover` | Open- en sluitpaar (dubbele RLM) |

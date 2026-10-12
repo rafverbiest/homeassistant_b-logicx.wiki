@@ -9,7 +9,7 @@ Manage addresses in the **integration options** (UI) or via [YAML](YAML-en) impo
 | YAML | HA entity | Notes |
 |------|-----------|-------|
 | `rlm` | `switch` | `on_command` / `off_command` (Set, Reset, Toggle, …) |
-| `dimmer` | `light` | Physical address. Slider 0–100, on/off via Set/Reset. See [Dimmer](Dimmer-en) |
+| `dimmer` | `light` | Physical address. Slider 0–100. On/off is a short Dimmer tap; Set/Reset is the answer. See [Dimmer](Dimmer-en) |
 | `softm` | `switch` | Same commands. Tracking and timer: [SoftM](SoftM-en) |
 | `readonly` | `binary_sensor` | Observe Set/Reset only; no control |
 | `shutter` | `cover` | Open and close pair (dual RLM) |
