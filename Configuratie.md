@@ -27,6 +27,8 @@ Een adres dat je verwijdert, verdwijnt bij het herladen ook uit de apparatenlijs
 
 `controller` is verplicht: `bhs` of `ha`. `bhs` laat het bedienen van de fysieke speler over aan BHS. De acht `source_*`-namen zijn labels op de widget in Home Assistant. Een adres zonder dit veld laadt niet; verwijder het en voeg het opnieuw toe.
 
+BHS-bediening is getest met een [NuVoP](https://b-logicx.be/Manual/BLConfig/HTML/NuVoP.html). NUV, AUD, ASD en ART24 gebruiken dezelfde busvorm. Bediening door Home Assistant is getest met Spotify en hoort te werken met elke mediaspeler die Home Assistant kan koppelen.
+
 `controller: ha` koppelt het adres aan een andere mediaspeler (`media_player:`) die reeds gekoppeld is met Home Assistant. Schakel hem best aan voor je de configuratie start. Elke `source_*` is een bron die die speler aan HA meldt. Een DSM-schermmodule, of deze widget, stuurt nog steeds `Misc` en `Select`. Home Assistant bedient daarna afspelen, het bewaarde stopcommando, het volume, het bewaarde dempcommando of `select_source` op de gekoppelde speler.
 
 Kiest die gekoppelde speler een bron uit de acht namen, of verandert afspelen, stoppen of dempen, dan werkt deze widget bij en stuurt `Misc` en `Select`, zodat de schermen volgen. De echo van dat paar gaat niet opnieuw naar de speler. Volume blijft bij de gekoppelde speler, en een bron buiten die acht namen ook.

@@ -27,6 +27,8 @@ An address you remove also disappears from the device list under the gateway whe
 
 `controller` is required: `bhs` or `ha`. `bhs` leaves control of the physical player to BHS. The eight `source_*` names are labels on the widget in Home Assistant. An address without this field does not load; delete it and add it again.
 
+BHS control was tested with a [NuVoP](https://b-logicx.be/Manual/BLConfig/HTML/NuVoP.html). NUV, AUD, ASD, and ART24 use the same bus shape. Home Assistant control was tested with Spotify and should work with any media player Home Assistant can link.
+
 `controller: ha` links the address to another media player (`media_player:`) that is already connected to Home Assistant. Turn it on before you start the configuration. Each `source_*` is a source that player reports to HA. A DSM display module, or this widget, still sends `Misc` and `Select`. Home Assistant then controls play, the stored stop command, the volume, the stored mute command, or `select_source` on the linked player.
 
 When that linked player picks a source that is one of the eight names, or changes play, stop, or mute, this widget updates and sends `Misc` and `Select`, so the displays follow. The echo of that pair is not passed on to the player again. Volume stays on the linked player, and so does a source outside those eight names.
