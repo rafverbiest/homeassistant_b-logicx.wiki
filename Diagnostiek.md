@@ -23,5 +23,3 @@ Voorbeeld met logfile (handig onder `screen`/`tmux`):
 python3 /config/custom_components/b_logicx/b_logicx/blxmonitor.py \
   -i 127.0.0.1 -p 10001 -l /config/blxbus.log
 ```
-
-Program-verkeer (vaak BLConfig) wordt standaard getoond. Tijdstempels: `YYYY-MM-DD HH:MM:SS.mmm`.

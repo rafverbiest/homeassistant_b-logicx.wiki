@@ -8,11 +8,11 @@ There are 3 ways to control dimmers:
 
 1. With Sfeer
 2. Individually
-3. With scenes via HA (this is the same as 1, except that HA takes over and controls the dimmers individually)
+3. With scenes via Home Assistant. This is the same as item 1, except that HA takes over B-Logicx Sfeer control and drives the dimmers individually. Have the INMs toggle a software member, which an HA automation then follows to call the right scene. You can also include other actions, such as closing the curtains or turning on the TV.
 
 All of these can be used together, but I would choose to do it only through Sfeer or scenes where possible. Because of the technical limits of the B-Logicx protocol, it is hard for Home Assistant to know the dimmer's set light level in percent. Home Assistant can set the dimmer to a requested percentage. A short tap leaves that percentage in place, but once the level is changed with an INM (for example by holding the button and releasing at the right moment) the percentage shown in HA is unknown afterwards, because it cannot be read back from the bus.
 
-## What a Sfeer is (set up via BLConfig)
+## What a B-Logicx Sfeer is (set up via BLConfig)
 
 A Sfeer is a recorded setting for the dimmers that share a group. You set the dimmers to a good level by hand and then record the Sfeer. It then sits at address 221 through 228. At most eight per room.
 
@@ -28,8 +28,10 @@ Finding a good level by holding the button is not a pleasant daily control. With
 
 | Option | YAML | Default |
 |--------|------|---------|
-| Remembers dim level when off | `remembers_level` | off |
+| Memo | `remembers_level` | off |
 | Participates in Sfeer | `participates_in_moods` | on |
+
+Memo means the module remembers the dim level when off.
 
 ```yaml
 - type: dimmer

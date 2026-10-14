@@ -7,11 +7,11 @@ Een dimmer is een busmember op een fysieke groep en een fysiek adres. Die groep 
 Er zijn 3 manieren om dimmers te besturen:
 1. Met Sferen
 2. Individueel
-3. Met Scenes via HA (dit is hetzelfde als nr.1 behalve dat HA de controle overneemt en de dimmers individueel bedient)
+3. Met Scenes via Home Assistant. Dit is hetzelfde als nr.1 behalve dat HA de sferen-controle van B-Logicx overneemt en de dimmers individueel bedient. Laat de INM's een software member togglen, die dan door een HA-automatisatie wordt gevolgd en de juiste scene oproept. Bovendien kan je dan ook nog andere acties erbij opnemen zoals gordijnen sluiten of de TV inschakelen.
 
 Alle manieren kunnen door elkaar gebruikt worden, maar zelf zou ik kiezen om het alleen via Sferen of Scenes te doen waar mogelijk. Door de technische limitaties van het B-Logicx protocol is het moeilijk voor Home Assistant om de ingestelde lichtwaarde in procent van de dimmer te weten te komen. Home Assistant kan wel de dimmer op een gevraagd percentage zetten. Een korte puls laat dat percentage staan, maar zodra het lichtniveau met een INM wordt aangepast (door bijvoorbeeld lang te drukken en op het goede moment los te laten) dan zal het getoonde percentage in HA daarna onbekend zijn omdat het niet over de bus kan worden ingelezen.
 
-## Wat een sfeer is (instellen via BLConfig)
+## Wat een B-Logicx sfeer is (instellen via BLConfig)
 
 Een sfeer is een opgenomen instelling voor de dimmers die een groep delen. Je zet de dimmers met de hand op een goed niveau en neemt de sfeer dan op. Ze ligt daarna op adres 221 tot en met 228. Per kamer zijn dat er hoogstens acht.
 
@@ -27,8 +27,10 @@ Een goed niveau zoeken door de knop ingedrukt te houden is geen prettige dagelij
 
 | Optie | YAML | Standaard |
 |-------|------|-----------|
-| Onthoudt het dimniveau bij uit | `remembers_level` | uit |
+| Memo | `remembers_level` | uit |
 | Neemt deel aan sferen | `participates_in_moods` | aan |
+
+Memo wil zeggen dat de module het dimniveau onthoudt bij uit.
 
 ```yaml
 - type: dimmer

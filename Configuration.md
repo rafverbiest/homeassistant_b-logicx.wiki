@@ -25,15 +25,16 @@ An address you remove also disappears from the device list under the gateway whe
 
 ## AUD
 
-`controller` is required: `bhs` or `ha`. `bhs` leaves control of the physical player to BHS. The eight `source_*` names are labels on the widget in Home Assistant. An address without this field does not load; delete it and add it again.
+`controller` is required: `bhs` or `ha`. `bhs` leaves control of the physical player to BHS. The eight `source_*` names are labels on the widget in Home Assistant.
 
-BHS control was tested with a [NuVoP](https://b-logicx.be/Manual/BLConfig/HTML/NuVoP.html). NUV, AUD, ASD, and ART24 use the same bus shape. Home Assistant control was tested with Spotify and should work with any media player Home Assistant can link.
+BHS control was tested with a [NuVoP](https://b-logicx.be/Manual/BLConfig/HTML/NuVoP.html). NUV, AUD, ASD, and ART24 use the same control, as far as I can tell.
 
-`controller: ha` links the address to another media player (`media_player:`) that is already connected to Home Assistant. Turn it on before you start the configuration. Each `source_*` is a source that player reports to HA. A DSM display module, or this widget, still sends `Misc` and `Select`. Home Assistant then controls play, the stored stop command, the volume, the stored mute command, or `select_source` on the linked player.
+Home Assistant control (`controller: ha`) was tested with Spotify, but it should work with any media player Home Assistant can link (such as Sonos, and others).
+Turn it on before you start the configuration. Each `source_*` is a source that the external player reports to HA. A DSM display module, or this widget, still sends `Misc` and `Select`. Home Assistant then controls play, the stored stop command, the volume, the stored mute command, or `select_source` on the linked player.
 
-When that linked player picks a source that is one of the eight names, or changes play, stop, or mute, this widget updates and sends `Misc` and `Select`, so the displays follow. The echo of that pair is not passed on to the player again. Volume stays on the linked player, and so does a source outside those eight names.
+When another of the eight named sources is chosen on that linked player, or play, stop, or mute changes, this widget updates and sends `Misc` and `Select`, so the DSM displays follow. A source outside those eight names is ignored.
 
-The options screen asks for BHS or Home Assistant before the source names. With Home Assistant you pick the media player while it is on, so its features can be read. The next screen offers only the stop and mute commands that player supports: stop, or pause when it has no stop, or turn off when it has neither; mute, or volume to 0 when it has no mute. `volume_step` is how many percentage points one press moves, from 1 to 20, starting at 5. It is stored when the player can set a volume. When the player can be turned on, play sends `turn_on` first while that player is off or in standby, then `media_play`. A source button stays `select_source` on its own. A player with no mute and no volume set can still be linked, and mute presses do nothing to it. When the source list is empty, turn the player on and open the screen again. Editing the same player while it reports nothing keeps the names and commands already chosen.
+The options screen asks for BHS or Home Assistant before the source names. With Home Assistant you pick the media player while it is on, so its features can be read. The next screen offers only the stop and mute commands that player supports: stop, or pause when it has no stop, or turn off when it has neither; mute, or volume to 0 when it has no mute. `volume_step` is how many percentage points one press moves, from 1 to 20, starting at 5 (this avoids excessive presses on the DSM). It is stored when the player can accept volume commands. When the player can be turned on, a play command sends `turn_on` first while that player is off or in standby, then `media_play`. A source button stays `select_source` on its own, without turning the player on. A player with no mute and no volume set can still be linked, and mute presses do nothing to it. When the source list is empty, turn the player on and open the screen again. Editing the same player while it reports nothing keeps the names and commands already chosen.
 
 ## WSM
 
@@ -41,15 +42,15 @@ The options screen asks for BHS or Home Assistant before the source names. With 
 
 ## BM8
 
-`type: bm8`. Eight buttons each sound a built-in chime. The ninth button stops the sound. The group is usually 1. An automation sounds a chime with `button.press`.
+`type: bm8`. Eight buttons each sound a built-in chime. The ninth button stops the sound. The group is usually 1. An automation in HA can sound any of the chimes with `button.press`.
 
 ## Status probe (`check_status`)
 
-For switches, read-only, covers, Sfeer, … you can send a bus **Status** at startup to ask for the state. With `check_status` off, switches and read-only sensors restore the last on/off and do not query the bus. Covers and Sfeer do not.
+For switches, read-only, covers, Sfeer, … you can send a bus **Status** at startup to ask for the state. With `check_status` off, switches and read-only sensors restore the last on/off and do not query the bus. Covers and Sfeer do not do that (yet).
 
 ## SoftM and bus repeater
 
-Global toggles live under **integration settings**:
+The main switches are in the **integration settings**:
 
 - SoftM status tracking → [SoftM](SoftM-en)  
 - TCP bus repeater → [Bus repeater](Bus-repeater-en)  

@@ -23,4 +23,4 @@ Without this feature you need a second NWM/NWX or a **NWM2** to run HA and BLCon
 
 ## Warning
 
-The repeater is still lightly tested. Do **not** rely on it yet as the only path for critical **Program** actions in BLConfig.
+The repeater is still lightly tested. Do **not** rely on it yet as the only path for critical **Program** actions by BLConfig.

@@ -33,7 +33,9 @@ This author is **not** affiliated with B-Logicx. The official site mentions Home
 - Read-only addresses as binary sensors  
 - Roller shutter (dual RLM) as cover  
 - AUD as a media player (sources, volume up/down, mute)  
-- Sfeer as a select list  
+- Sfeer in a drop-down list  
 - Dimmer as a light (percent, on/off)  
 - LDM (light), TSM (temperature), WSM (wind speed), BM8 (doorbell), RTC sync (incl. DST)  
-- SoftM VSM in HA, TCP bus repeater, YAML import/export  
+- SoftM virtual status module (unlimited)  
+- TCP bus repeater (connect BLConfig or others while the integration keeps running)  
+- YAML import/export  

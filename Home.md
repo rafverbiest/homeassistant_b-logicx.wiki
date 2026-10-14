@@ -33,7 +33,9 @@ Deze auteur is **niet** gelieerd aan B-Logicx. De officiële site vermeldt Home 
 - Alleen-lezen adressen als binary sensor  
 - Rolluik (dubbele RLM) als cover  
 - AUD als mediaspeler (bronnen, volume omhoog/omlaag, dempen)  
-- Sfeer als keuzelijst  
+- Sferen in drop-down keuzelijst
 - Dimmer als lamp (percentage, aan/uit)  
 - LDM (licht), TSM (temperatuur), WSM (windsnelheid), BM8 (deurbel), RTC-sync (incl. DST)  
-- SoftM VSM in HA, TCP bus repeater, YAML import/export  
+- SoftM Virtuele Status Module (ongelimiteerd)
+- TCP bus repeater (BLConfig of anderen verbinden terwijl de integratie blijft lopen)
+- YAML import/export

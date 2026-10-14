@@ -30,4 +30,4 @@ Door gebruik te maken van Home Assistant zijn allerlei complexere automatisaties
 
 - Met Zigbee-raam/deursensoren: laat niet toe dat het rolgordijn zich sluit als het raam nog open staat, om schade te voorkomen.
 - Lees het tarief uit van je digitale meter (of online als je prijs per kwartier bepaald wordt) en schakel niet-prioritaire gebruikers via RLM’s in en uit afhankelijk van drempelwaarden.
-- Zet je boiler aan of uit gebaseerd op de opbrengst van je zonnepanelen. Lees dit rechtstreeks uit de omvormer, en hou zelfs rekening met het weerbericht.
+- Zet je boiler aan of uit met een RLM, gebaseerd op de opbrengst van je zonnepanelen. Lees dit rechtstreeks uit de omvormer, en hou zelfs rekening met het weerbericht.

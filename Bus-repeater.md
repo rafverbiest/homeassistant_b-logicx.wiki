@@ -24,4 +24,4 @@ Zonder deze functie heb je een tweede NWM/NWX of een **NWM2** nodig om HA en BLC
 
 ## Waarschuwing
 
-De repeater is nog weinig getest. Gebruik hem voorlopig **niet** als enige pad voor kritieke **Program**-acties in BLConfig.
+De repeater is nog weinig getest. Gebruik hem voorlopig **niet** als enige pad voor kritieke **Program**-acties door BLConfig.
