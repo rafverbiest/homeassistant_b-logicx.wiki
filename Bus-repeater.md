@@ -2,7 +2,7 @@
 
 **Nederlands** · [English](Bus-repeater-en) · [← Home](Home)
 
-BL-NWM / BL-NWX aanvaarden **één** TCP-client. Met de repeater houdt Home Assistant die ene link open en luistert op HA (standaardpoort `10001`), zodat **BLConfig** / **blxmonitor** op hetzelfde LAN-subnet als de NWM de bus kunnen delen.
+NWM / NWX aanvaarden **één** TCP-client. Met de repeater houdt Home Assistant die ene link open en luistert op HA (standaardpoort `10001`), zodat **BLConfig** / **blxmonitor** op hetzelfde LAN-subnet als de NWM de bus kunnen delen.
 
 ## Inschakelen
 
@@ -20,7 +20,7 @@ In de integratie-instellingen vul je een **CIDR** in (bijvoorbeeld `192.168.50.0
 
 ## Zonder repeater
 
-Zonder deze functie heb je een tweede NWM/NWX of een **BL-NWM2** nodig om HA en BLConfig tegelijk te gebruiken.
+Zonder deze functie heb je een tweede NWM/NWX of een **NWM2** nodig om HA en BLConfig tegelijk te gebruiken.
 
 ## Waarschuwing
 

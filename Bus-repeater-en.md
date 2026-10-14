@@ -2,7 +2,7 @@
 
 [Nederlands](Bus-repeater) · **English** · [← Home](Home-en)
 
-BL-NWM / BL-NWX accept **one** TCP client. With the repeater enabled, Home Assistant keeps that single link and listens on HA (default port `10001`) so **BLConfig** / **blxmonitor** on the same LAN subnet as the NWM can share the bus.
+NWM / NWX accept **one** TCP client. With the repeater enabled, Home Assistant keeps that single link and listens on HA (default port `10001`) so **BLConfig** / **blxmonitor** on the same LAN subnet as the NWM can share the bus.
 
 ## Enabling
 
@@ -19,7 +19,7 @@ In integration settings you enter a **CIDR** (for example `192.168.50.0/24`). On
 
 ## Without the repeater
 
-Without this feature you need a second NWM/NWX or a **BL-NWM2** to run HA and BLConfig at the same time.
+Without this feature you need a second NWM/NWX or a **NWM2** to run HA and BLConfig at the same time.
 
 ## Warning
 

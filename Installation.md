@@ -16,7 +16,7 @@
 4. **Add** → find **B-Logicx** → **Download**.
 5. **Restart** Home Assistant.
 6. **Settings → Devices & services → Add integration → B-Logicx**.
-7. Enter the **IP address** of the BL-NWM / BL-NWX (default port `10001`).
+7. Enter the **IP address** of the NWM / NWX (default port `10001`).
 
 Also see the [README](https://github.com/rafverbiest/homeassistant_b-logicx/blob/main/README.en.md#install-with-hacs-custom-repository).
 

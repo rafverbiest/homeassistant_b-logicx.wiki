@@ -23,21 +23,21 @@ Manage addresses in the **integration options** (UI) or via [YAML](YAML-en) impo
 
 An address you remove also disappears from the device list under the gateway when the integration reloads.
 
-## BL-AUD
+## AUD
 
 `controller` is required: `bhs` or `ha`. `bhs` leaves control of the physical player to BHS. The eight `source_*` names are labels on the widget in Home Assistant. An address without this field does not load; delete it and add it again.
 
-`controller: ha` links the address to another media player (`media_player:`) that is already connected to Home Assistant. Turn it on before you start the configuration. Each `source_*` is a source that player reports to HA. A BL-DSM display module, or this widget, still sends `Misc` and `Select`. Home Assistant then controls play, the stored stop command, the volume, the stored mute command, or `select_source` on the linked player.
+`controller: ha` links the address to another media player (`media_player:`) that is already connected to Home Assistant. Turn it on before you start the configuration. Each `source_*` is a source that player reports to HA. A DSM display module, or this widget, still sends `Misc` and `Select`. Home Assistant then controls play, the stored stop command, the volume, the stored mute command, or `select_source` on the linked player.
 
 When that linked player picks a source that is one of the eight names, or changes play, stop, or mute, this widget updates and sends `Misc` and `Select`, so the displays follow. The echo of that pair is not passed on to the player again. Volume stays on the linked player, and so does a source outside those eight names.
 
 The options screen asks for BHS or Home Assistant before the source names. With Home Assistant you pick the media player while it is on, so its features can be read. The next screen offers only the stop and mute commands that player supports: stop, or pause when it has no stop, or turn off when it has neither; mute, or volume to 0 when it has no mute. `volume_step` is how many percentage points one press moves, from 1 to 20, starting at 5. It is stored when the player can set a volume. When the player can be turned on, play sends `turn_on` first while that player is off or in standby, then `media_play`. A source button stays `select_source` on its own. A player with no mute and no volume set can still be linked, and mute presses do nothing to it. When the source list is empty, turn the player on and open the screen again. Editing the same player while it reports nothing keeps the names and commands already chosen.
 
-## BL-WSM
+## WSM
 
 `type: wsm`. The sensor shows the wind speed in km/h, from 0 to 50.
 
-## BL-BM8
+## BM8
 
 `type: bm8`. Eight buttons each sound a built-in chime. The ninth button stops the sound. The group is usually 1. An automation sounds a chime with `button.press`.
 

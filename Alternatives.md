@@ -4,9 +4,9 @@
 
 ## Some modules are no longer needed
 
-With a **BL-NWM / BL-NWX** and this Home Assistant integration, HA is already on the B-Logicx bus. That means a separate B-Logicx WiFi path for switches is no longer needed.
+With a **NWM / NWX** and this Home Assistant integration, HA is already on the B-Logicx bus. That means a separate B-Logicx WiFi path for switches is no longer needed.
 
-**BL-ST2**, **BL-ST4**, and **BL-WRL** provide a way to link B-Logicx to a (dedicated) WiFi network and control switches or actions remotely.
+**ST2**, **ST4**, and **WRL** provide a way to link B-Logicx to a (dedicated) WiFi network and control switches or actions remotely.
 
 Because this integration monitors and controls the bus directly, for *new* wireless switches and actuators you can often choose what Home Assistant already supports well — for example **Shelly**, **Zigbee**, **Matter**, or another HA integration — and let those work together in HA with your existing B-Logicx members (RLMs, SoftMs, Sfeer, RTC, …).
 

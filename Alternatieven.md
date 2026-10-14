@@ -4,9 +4,9 @@
 
 ## Sommige modules zijn niet meer nodig
 
-Met een **BL-NWM / BL-NWX** en deze Home Assistant-integratie zit HA al op de B-Logicx-bus. Daardoor is een apart B-Logicx-WiFi-traject voor schakelaars niet meer nodig.
+Met een **NWM / NWX** en deze Home Assistant-integratie zit HA al op de B-Logicx-bus. Daardoor is een apart B-Logicx-WiFi-traject voor schakelaars niet meer nodig.
 
-**BL-ST2**, **BL-ST4** en **BL-WRL** bieden een manier om B-Logicx te koppelen aan een (dedicated) WiFi-netwerk en zo schakelaars of acties op afstand te bedienen.
+**ST2**, **ST4** en **WRL** bieden een manier om B-Logicx te koppelen aan een (dedicated) WiFi-netwerk en zo schakelaars of acties op afstand te bedienen.
 
 Omdat deze integratie de bus rechtstreeks monitort en bestuurt, kun je voor *nieuwe* draadloze schakelaars en actuatoren vaak kiezen voor wat Home Assistant al goed ondersteunt — bijvoorbeeld **Shelly**, **Zigbee**, **Matter**, of een andere HA-integratie — en die in HA laten samenwerken met je bestaande B-Logicx-leden (RLM’s, SoftM’s, sfeer, RTC, …).
 

@@ -16,7 +16,7 @@
 4. **Add** → zoek **B-Logicx** → **Download**.
 5. **Herstart** Home Assistant.
 6. **Instellingen → Apparaten en diensten → Integratie toevoegen → B-Logicx**.
-7. Vul het **IP-adres** van de BL-NWM / BL-NWX in (standaardpoort `10001`).
+7. Vul het **IP-adres** van de NWM / NWX in (standaardpoort `10001`).
 
 Zie ook de [README](https://github.com/rafverbiest/homeassistant_b-logicx#installeren-met-hacs-custom-repository).
 

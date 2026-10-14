@@ -10,7 +10,7 @@ Repo: [homeassistant_b-logicx](https://github.com/rafverbiest/homeassistant_b-lo
 
 [B-Logicx](https://b-logicx.be/) is een Belgische producent van domotica (Heist-op-den-Berg). Hun bus gebruikt EIB/KNX-bekabeling en 24 V DC (zwart = 0, rood = +24 V, geel = bussignaal). Het protocol is eenvoudig: elk datagram is **twee bytes** (commando + groep, adres).
 
-Deze auteur is **niet** gelieerd aan B-Logicx. De officiële site vermeldt Home Assistant via hun BHS Home Server; dit project koppelt HA **rechtstreeks** aan een **BL-NWM / BL-NWX** en houdt die TCP-verbinding open.
+Deze auteur is **niet** gelieerd aan B-Logicx. De officiële site vermeldt Home Assistant via hun BHS Home Server; dit project koppelt HA **rechtstreeks** aan een **NWM / NWX** en houdt die TCP-verbinding open.
 
 **BLConfig** blijft nodig om hardware te programmeren. Deze integratie leest/schrijft busleden zodat B-Logicx kan samenwerken met Zigbee, Shelly, Modbus, enz.
 
@@ -32,8 +32,8 @@ Deze auteur is **niet** gelieerd aan B-Logicx. De officiële site vermeldt Home 
 - RLM- en SoftM-schakelaars  
 - Alleen-lezen adressen als binary sensor  
 - Rolluik (dubbele RLM) als cover  
-- BL-AUD als mediaspeler (bronnen, volume omhoog/omlaag, dempen)  
+- AUD als mediaspeler (bronnen, volume omhoog/omlaag, dempen)  
 - Sfeer als keuzelijst  
 - Dimmer als lamp (percentage, aan/uit)  
-- LDM (licht), TSM (temperatuur), WSM (windsnelheid), BL-BM8 (deurbel), RTC-sync (incl. DST)  
+- LDM (licht), TSM (temperatuur), WSM (windsnelheid), BM8 (deurbel), RTC-sync (incl. DST)  
 - SoftM VSM in HA, TCP bus repeater, YAML import/export  
