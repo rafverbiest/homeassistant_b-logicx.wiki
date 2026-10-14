@@ -2,7 +2,7 @@
 
 **Nederlands** · [English](SoftM-en) · [← Home](Home)
 
-Home Assistant kan als **virtuele statusmodule (VSM)** optreden voor Software Members (SoftM) — vergelijkbaar met een hardware BL-STA.
+Home Assistant kan als **virtuele statusmodule (VSM)** optreden voor Software Members (SoftM) — vergelijkbaar met een hardware BL-STM.
 
 ## Busgedrag
 
@@ -22,5 +22,5 @@ Beide nodig:
 ## Belangrijke regels
 
 - SoftM-tracking **niet** combineren met `check_status` op hetzelfde adres (YAML/UI weigeren dat). Je kan onmogelijk tegelijk de statusmodule zijn voor een adres én de status opvragen aan de bus: dat Status-commando zou dan door jezelf moeten worden beantwoord, wat geen steek houdt.
-- SoftM-tracking **niet** inschakelen als een hardware **BL-STA** dat SoftM-adres al volgt.
+- SoftM-tracking **niet** inschakelen als een hardware **BL-STM** dat SoftM-adres al volgt.
 - SoftM-adressen **moeten** `on_command: Set` en `off_command: Reset` gebruiken. Toggle (of een ander commando) wordt geweigerd: de virtuele statusmodule beantwoordt bus-Toggle (en Timer) al; een HA-Toggle zou dubbel omschakelen.
